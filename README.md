@@ -1,2 +1,3 @@
-# super-survey-tool-1wma
-Automated issue comment bot repository
+# Super Survey Tool 1Wma
+
+Automated issue comment bot repository.
